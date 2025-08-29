@@ -1,0 +1,1 @@
+"""# CLI principal (usar typer)""" 
